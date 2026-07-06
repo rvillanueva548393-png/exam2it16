@@ -1,0 +1,157 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f7;
+    color: #1f2937;
+}
+
+.page {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 24px 16px;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.header h1,
+.header h2,
+.header h3 {
+    margin: 0;
+}
+
+.card {
+    background: #ffffff;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    padding: 22px;
+    margin: 0 auto 20px;
+    max-width: 520px;
+}
+
+.form-group {
+    margin-bottom: 14px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.95rem;
+}
+
+input[type='text'],
+input[type='password'],
+input[type='email'] {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    background: #ffffff;
+    font-size: 0.98rem;
+}
+
+input[type='text']:focus,
+input[type='password']:focus,
+input[type='email']:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+.button-row,
+.nav-links {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+button,
+.btn-primary,
+.btn-secondary,
+input[type='submit'] {
+    cursor: pointer;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-size: 0.95rem;
+}
+
+.btn-primary {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+.btn-secondary {
+    background: #f3f4f6;
+    color: #1f2937;
+}
+
+.error {
+    background: #fff1f2;
+    border: 1px solid #fecaca;
+    color: #991b1b;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #cbd5e1;
+    background: #ffffff;
+}
+
+th,
+td {
+    padding: 12px 10px;
+    border: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+thead {
+    background: #f1f5f9;
+}
+
+tbody tr:nth-child(even) {
+    background: #f8fafc;
+}
+
+.action-cell {
+    width: 140px;
+}
+
+.table-card {
+    overflow-x: auto;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+nav a {
+    color: #2563eb;
+    text-decoration: none;
+}
+
+@media (max-width: 640px) {
+    .page {
+        padding: 16px 12px;
+    }
+
+    th,
+    td {
+        padding: 10px 8px;
+    }
+}
